@@ -56,7 +56,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 
 build
 config.json
@@ -66,3 +65,4 @@ config.json
 
 
 
+config.bat
